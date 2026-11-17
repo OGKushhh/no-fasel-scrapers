@@ -47,6 +47,15 @@
                 "https://www.fasel-hd.co/episodes/%d9%85%d8%b3%d9%84%d8%b3%d9%84-st-denis-medical-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-17",
                 "https://www.fasel-hd.co/episodes/%d9%85%d8%b3%d9%84%d8%b3%d9%84-st-denis-medical-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-18"
             ]
+        },
+        "3": {
+            "poster": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/0c0e830fcb167a9eb8b263ad8cabb49f-400x600.jpg",
+            "episodes": [
+                "https://www.fasel-hd.co/episodes/%d9%85%d8%b3%d9%84%d8%b3%d9%84-st-denis-medical-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-1",
+                "https://www.fasel-hd.co/episodes/%d9%85%d8%b3%d9%84%d8%b3%d9%84-st-denis-medical-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2",
+                "https://www.fasel-hd.co/episodes/%d9%85%d8%b3%d9%84%d8%b3%d9%84-st-denis-medical-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-3"
+            ]
         }
-    }
+    },
+    "last_updated": "2026-11-17T20:18:20.599216+00:00"
 }
