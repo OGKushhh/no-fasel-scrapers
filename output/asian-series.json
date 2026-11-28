@@ -8590,7 +8590,8 @@
         "ReleaseDate": "2024",
         "EpisodeDuration": "70د",
         "Number Of Episodes Text": 16,
-        "last_scraped": "2026-05-28T07:27:20.168703+00:00"
+        "last_scraped": "2026-05-28T07:27:20.168703+00:00",
+        "Number Of Episodes": 17
     },
     "248393": {
         "Title": "مسلسل The Auditors",
@@ -39625,5 +39626,87 @@
         "EpisodeDuration": "",
         "Number Of Episodes Text": 12,
         "last_scraped": "2026-11-14T13:01:27.607730+00:00"
+    },
+    "314437": {
+        "Title": "مسلسل The Blue Road",
+        "Category": "asian-series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/0580048aba73d0c08c42d6d3cf46d708-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+        ],
+        "GenresAr": [
+            "Crime",
+            "Drama",
+            "Mystery"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يلاحق محققان قاتلًا يترك جثثًا مشوهة ورسائل مشفرة في جميع أنحاء اليابان وكوريا. يظهر نص كوري مع ضحايا طوكيو، وياباني مع ضحايا كوريين، مما يؤدي إلى مطاردة دولية.",
+        "SeasonsUrl": "https://www.fasel-hd.co/asian_seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-blue-road",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Korean, Japanese",
+        "ReleaseDate": "2026-11-20",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-11-21T09:53:34.645800+00:00"
+    },
+    "314216": {
+        "Title": "مسلسل Summer Vacation",
+        "Category": "asian-series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/757383c0e933c82b134f7afb537d1932.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+        ],
+        "GenresAr": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يحكي قصة فتاة عادية في المدرسة الثانوية تبلغ من العمر 18 عامًا تعود إلى الواقع بعد أن خاضت تجارب غامضة في إجازتها الصيفية.",
+        "SeasonsUrl": "https://www.fasel-hd.co/asian_seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-summer-vacation",
+        "Status": "",
+        "ViewingLevel": "",
+        "Language": "Korean",
+        "ReleaseDate": "2026-10-26",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 10,
+        "last_scraped": "2026-11-21T09:54:20.604249+00:00"
+    },
+    "314151": {
+        "Title": "مسلسل Sword & Silence",
+        "Category": "asian-series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/5203342fff37a3f69f0b4a3cfcaed94d-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Action",
+            "Historical"
+        ],
+        "GenresAr": [
+            "Action",
+            "Historical"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 70,
+        "Country": null,
+        "Description": "تدور أحداث هذه الملحمة التاريخية في أواخر القرن السابع المضطرب، وتؤرخ الحرب الشرسة التي اندلعت عندما اصطدمت جوجوريو وسيلا وبايكجي وأسرة تانغ من أجل السيادة المطلقة. في قلب الصراع يوجد كيم بيوب مين، الأمير صاحب الرؤية الذي من المقرر أن يصبح الملك مونمو ويكمل المهمة الضخمة المتمثلة في توحيد شبه الجزيرة الممزقة.",
+        "SeasonsUrl": "https://www.fasel-hd.co/asian_seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-sword-silence",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "الكورية",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "70د",
+        "Number Of Episodes Text": 28,
+        "last_scraped": "2026-11-21T09:54:30.977486+00:00"
     }
 }

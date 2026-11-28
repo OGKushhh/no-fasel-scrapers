@@ -8203,7 +8203,7 @@
         "EpisodeDuration": "60د",
         "Number Of Episodes Text": 10,
         "last_scraped": "2026-05-28T02:09:46.044505+00:00",
-        "Number Of Episodes": 18
+        "Number Of Episodes": 19
     },
     "276227": {
         "Title": "مسلسل Born to Be Viral: The Real Lives of Kidfluencers",
@@ -27161,7 +27161,8 @@
         "ReleaseDate": "2025",
         "EpisodeDuration": "",
         "Number Of Episodes Text": 8,
-        "last_scraped": "2026-05-28T02:09:46.044505+00:00"
+        "last_scraped": "2026-05-28T02:09:46.044505+00:00",
+        "Number Of Episodes": 18
     },
     "231496": {
         "Title": "مسلسل Cindy la Regia: The High School Years",
@@ -42225,7 +42226,7 @@
         "EpisodeDuration": "45د",
         "Number Of Episodes Text": 10,
         "last_scraped": "2026-05-03T05:14:04.804565+00:00",
-        "Number Of Episodes": 34
+        "Number Of Episodes": 35
     },
     "191157": {
         "Title": "مسلسل Save Our Squad",
@@ -55548,7 +55549,8 @@
         "ReleaseDate": "2025",
         "EpisodeDuration": "60د",
         "Number Of Episodes Text": 10,
-        "last_scraped": "2026-05-03T10:09:51.076946+00:00"
+        "last_scraped": "2026-05-03T10:09:51.076946+00:00",
+        "Number Of Episodes": 30
     },
     "137402": {
         "Title": "مسلسل Stalk",
@@ -107714,7 +107716,8 @@
         "ReleaseDate": "2026-11-06",
         "EpisodeDuration": "",
         "Number Of Episodes Text": 0,
-        "last_scraped": "2026-11-10T20:47:41.878788+00:00"
+        "last_scraped": "2026-11-10T20:47:41.878788+00:00",
+        "Number Of Episodes": 4
     },
     "310291": {
         "Title": "مسلسل Anaesthesia",
@@ -108025,5 +108028,227 @@
         "EpisodeDuration": "",
         "Number Of Episodes Text": 7,
         "last_scraped": "2026-11-14T11:22:09.949166+00:00"
+    },
+    "314446": {
+        "Title": "مسلسل Melania: The Series",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/068871ceb42c5afe4929dc22dea91e0c-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Biography",
+            "Crime"
+        ],
+        "GenresAr": [
+            "Biography",
+            "Crime"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يتبع ميلانيا ترامب وهي تتنقل في حياتها كسيدة أولى، وتقدم قصصًا لم تروى من قبل ونظرة ثاقبة للأيام التي تلت حفل التنصيب الرئاسي السابع والأربعين.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-melania-the-series",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-11-20",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 2,
+        "last_scraped": "2026-11-21T09:43:52.606209+00:00"
+    },
+    "314418": {
+        "Title": "مسلسل Prisoner",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/86ee30c25e31a6b2728637360eed63a3-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Action",
+            "Crime",
+            "Thriller",
+            "Action"
+        ],
+        "GenresAr": [
+            "Action",
+            "Crime",
+            "Thriller",
+            "اكشن"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 45,
+        "Country": null,
+        "Description": "يتتبع الفيلم ضابط سجن شاب ينقل سجينًا ذا قيمة عالية للإدلاء بشهادته ضد عصابته الإجرامية، وتتطور علاقتهما طوال الرحلة المحفوفة بالمخاطر.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-prisoner",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-04-30",
+        "EpisodeDuration": "45د",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-11-21T09:44:01.723837+00:00"
+    },
+    "314366": {
+        "Title": "مسلسل The Altruists",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/50d9a955e20a4c97a69f855a562a03aa-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Biography",
+            "Crime",
+            "Drama"
+        ],
+        "GenresAr": [
+            "Biography",
+            "Crime",
+            "Drama"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يتبع القصة الرومانسية المضطربة بين سام بانكمان فرايد، المؤسس المشارك لشركة FTX، وصديقته كارولين إليسون. ويصور محاولاتهم الطموحة لإحداث ثورة في النظام المالي، مما أدى إلى احتيال بقيمة 36 مليار دولار.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-altruists",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-11-19",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-11-21T09:44:10.074524+00:00"
+    },
+    "314319": {
+        "Title": "مسلسل Vienna Game",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/3be6e6b92226db2d54d3516c9b0dad12-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "History"
+        ],
+        "GenresAr": [
+            "Comedy",
+            "Drama",
+            "History"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "الحفل الذي استمر سبعة أشهر في فيينا يسخر من الدبلوماسية الأوروبية. تتحكم النساء في الأمور خلف الكواليس، ويحلن النزاعات الإقليمية بينما يستمتع السياسيون.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-vienna-game",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "",
+        "ReleaseDate": "2026-11-18",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-11-21T09:44:19.311065+00:00"
+    },
+    "314305": {
+        "Title": "مسلسل Valentina and the 12 Signs",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/0980631b4295b5dd54e893c190408357-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "GenresAr": [
+            "Comedy",
+            "Romance"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 45,
+        "Country": null,
+        "Description": "يتتبع الفيلم فالنتينا التي يخونها صديقها، وقد أخبرتها أن مشكلتهما هي عدم التوافق الفلكي، لذلك قررت مواعدة رجال من كل برج ومشاركة تجاربها في بث فيديو.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-valentina-and-the-12-signs",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Portuguese",
+        "ReleaseDate": "2026-11-18",
+        "EpisodeDuration": "45د",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-11-21T09:44:28.162386+00:00"
+    },
+    "314297": {
+        "Title": "مسلسل The Law of Beasts",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/7c5d9c49fe85069a268186d9bb1e7a3c-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "Drama"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "مستوحى من أحداث حقيقية صدمت الأمة وأدت في النهاية إلى إنشاء قانون الوحش المثير للجدل في بولندا",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-law-of-beasts",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "",
+        "ReleaseDate": "2026-11-18",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 4,
+        "last_scraped": "2026-11-21T09:44:36.941641+00:00"
+    },
+    "314282": {
+        "Title": "مسلسل Gordon",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/f61bf8709cd79b2cb51da15163cfd0ac-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Action",
+            "Biography",
+            "Crime",
+            "Action"
+        ],
+        "GenresAr": [
+            "Action",
+            "Biography",
+            "Crime",
+            "اكشن"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "ينتقل لص سيارات سابق مع زوجته وابنه الرضيع إلى منزل جديد، ويقدم نفسه على أنه رجل أعمال نبيل بينما يقود سرًا عصابة في عمليات السطو وبناء ممرات مخفية للتجسس على عائلته.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-gordon",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Spanish",
+        "ReleaseDate": "2026-11-18",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 7,
+        "last_scraped": "2026-11-21T09:44:45.764371+00:00"
+    },
+    "313984": {
+        "Title": "مسلسل The Countess of Monte Cristo",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/845463146c3ed9a0e8a7f682a683dfb5-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Action",
+            "Adventure",
+            "Drama",
+            "Action"
+        ],
+        "GenresAr": [
+            "Action",
+            "Adventure",
+            "Drama",
+            "اكشن"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 45,
+        "Country": null,
+        "Description": "بعد أن سُجن خطيبها البحري خطأً في مرسيليا عام 1815، تنتهي محاولة إنقاذ امرأة مصممة على ذلك بمأساة، مما قادها إلى طريق الانتقام من المتآمرين الأقوياء.",
+        "SeasonsUrl": "https://www.fasel-hd.co/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-countess-of-monte-cristo",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "French",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "45د",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-11-21T09:44:54.705497+00:00"
     }
 }
