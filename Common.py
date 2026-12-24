@@ -55,7 +55,7 @@ MAX_RETRIES = 3
 BACKOFF_FACTOR = 2
 IMPERSONATIONS = ["chrome131", "chrome133a", "safari17_0"]
 
-FASEL_BASE_URL = "https://www.fasel-hd.co/"
+FASEL_BASE_URL = "https://www.faselhd.cc/"
 
 # For other sites (leave as is)
 CIMA_NOW_SELECTOR = ("class name", "owl-head.owl-loaded.owl-drag")
