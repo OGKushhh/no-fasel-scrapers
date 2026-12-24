@@ -20,7 +20,7 @@ from time import sleep
 from bs4 import BeautifulSoup
 from Common import (
     DEBUG, FASEL_BASE_URL, REQUEST_DELAY, JITTER,
-    get_website_safe, get_number_of_pages, get_paginated_url,
+    get_website_safe, get_number_of_pages, get_paginated_url, is_promo_link,
     get_content_id, clean_iframe_source, get_content_format, get_genres_both,
     extract_country, extract_runtime, extract_description,
     extract_release_date, extract_language
@@ -121,6 +121,8 @@ def scrape_category(path: str):
             if not link:
                 continue
             detail_url = link["href"]
+            if is_promo_link(detail_url):
+                continue  # FaselPlus promo card, not a movie
             numeric_id = extract_numeric_id(detail_url)
             if numeric_id and numeric_id in existing_ids:
                 continue

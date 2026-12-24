@@ -578,6 +578,15 @@ def extract_video_source(page_url: str, headless: bool = True) -> str:
 # ----------------------------------------------------------------------
 #  Convenience sync functions for metadata scraping (FaselHD)
 # ----------------------------------------------------------------------
+# FaselPlus promo cards injected into listing grids (e.g. /most_recent)
+# link to /faselplus instead of real content — skip them everywhere.
+PROMO_LINK_TOKENS = ("/faselplus",)
+
+def is_promo_link(url: str) -> bool:
+    """True if url is a FaselPlus promo card link, not real content."""
+    href = (url or "").lower()
+    return any(tok in href for tok in PROMO_LINK_TOKENS)
+
 def get_latest_movies(soup: BeautifulSoup) -> List[dict]:
     movies = []
     divs = soup.select(".blockMovie") or soup.select(".postDiv")
@@ -585,6 +594,8 @@ def get_latest_movies(soup: BeautifulSoup) -> List[dict]:
         link = div.find("a")
         if not link:
             continue
+        if is_promo_link(link.get("href", "")):
+            continue  # FaselPlus promo card, not a real movie
         img = link.find("img")
         img_src = img.get("data-src") or img.get("src", "") if img else ""
         title_elem = link.find("div", class_="h5") or link.find("div", class_="h1")
