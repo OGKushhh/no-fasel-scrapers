@@ -108039,8 +108039,8 @@
             "Crime"
         ],
         "GenresAr": [
-            "Biography",
-            "Crime"
+            "سيرة ذاتية",
+            "جريمة"
         ],
         "Format": "1080p WEB-DL",
         "Runtime": null,
@@ -108096,9 +108096,9 @@
             "Drama"
         ],
         "GenresAr": [
-            "Biography",
-            "Crime",
-            "Drama"
+            "سيرة ذاتية",
+            "جريمة",
+            "دراما"
         ],
         "Format": "1080p WEB-DL",
         "Runtime": null,
@@ -108124,9 +108124,9 @@
             "History"
         ],
         "GenresAr": [
-            "Comedy",
-            "Drama",
-            "History"
+            "كوميدي",
+            "دراما",
+            "تاريخي"
         ],
         "Format": "1080p WEB-DL",
         "Runtime": null,
@@ -108151,8 +108151,8 @@
             "Romance"
         ],
         "GenresAr": [
-            "Comedy",
-            "Romance"
+            "كوميدي",
+            "رومانسية"
         ],
         "Format": "1080p WEB-DL",
         "Runtime": 45,
@@ -108176,7 +108176,7 @@
             "Drama"
         ],
         "GenresAr": [
-            "Drama"
+            "دراما"
         ],
         "Format": "1080p WEB-DL",
         "Runtime": null,
@@ -108250,5 +108250,979 @@
         "EpisodeDuration": "45د",
         "Number Of Episodes Text": 8,
         "last_scraped": "2026-11-21T09:44:54.705497+00:00"
+    },
+    "316987": {
+        "Title": "مسلسل Dig",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/069aeeb59c60757b6359eb90fadeced0-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Adventure",
+            "Comedy",
+            "Mystery"
+        ],
+        "GenresAr": [
+            "مغامرة",
+            "كوميدي",
+            "غموض"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يتناول العمل قصة أربع نساء يشاركن في أعمال تنقيب أثري باليونان، وتواجه كل منهن تحديات مختلفة، قبل أن يقودهن اكتشاف سر مدفون قد يغير مجرى التاريخ إلى التورط في مؤامرة دولية خطيرة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-dig",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 10,
+        "last_scraped": "2026-12-24T23:55:11.778573+00:00"
+    },
+    "316936": {
+        "Title": "مسلسل Honey",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/3a4f7128831a0ee30faea396d82f79ae-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Romance"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "دراما",
+            "رومانسية"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "في عام 1982، يتعين على عميلة الاستخبارات مارتا، المتخفية في مهمة سرية، تفادي كشف هويتها من قِبل فريدريش باومان، الرئيس الجديد لجهاز الشتازي، وذلك أثناء تنفيذ مهمتها في أراضٍ معادية خلال الحرب الباردة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-honey",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-24T23:55:20.119967+00:00"
+    },
+    "316781": {
+        "Title": "مسلسل Raising the Cannons",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/ff11ee1e1b64a06adc967f2fb421863a-400x600.webp",
+        "Source": "",
+        "Genres": [
+            "Documentary",
+            "Reality tv",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "Documentary",
+            "Reality tv",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "لقد أمضى نيك كانون عقودًا من الزمن في الترفيه عن العالم. وهو الآن يسمح للكاميرات بالدور الوحيد الذي يهمه أكثر: الأبوة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-raising-the-cannons",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:55:28.518677+00:00"
+    },
+    "316737": {
+        "Title": "مسلسل Frisco King",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/0df33234a217ab998cf08c992df1e5b1-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Drama"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "داخل السجن، تنشأ صداقة بين المجرم السابق (راسل لي واشنطن جونيور) و(دوايت)، لكن حين يُكلف من قبل المافيا بقتله في تولسا، يتخذ مسارًا غير متوقع، مستلهمًا من علاقتهما فكرة تأسيس إمبراطوريته الإجرامية الخاصة في فريسكو بولاية تكساس.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-frisco-king",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2027",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:55:36.844681+00:00"
+    },
+    "316722": {
+        "Title": "مسلسل Beyond Society",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/bc02e5ad029ca5015318d5e56dff6d48-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Documentary",
+            "History",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "Documentary",
+            "History",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "كان حادث تحطم طائرة الأنديز عام 1972 مجرد البداية. يكشف الناجون وعائلات الضحايا عن الآثار الأولية للمأساة، ويواجهون ما جاء بعد الإنقاذ وكيف أعاد تشكيل حياتهم إلى الأبد.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-beyond-society",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Spanish",
+        "ReleaseDate": "2026-12-18",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 3,
+        "last_scraped": "2026-12-24T23:55:45.561000+00:00"
+    },
+    "316706": {
+        "Title": "مسلسل Living the Dream",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/abca53df246982280c5914412c8a31a7-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Animation",
+            "Comedy"
+        ],
+        "GenresAr": [
+            "أنميشن",
+            "كوميدي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يتبع أفضل الأصدقاء ديس وراي، اثنان من سكان لندن عالقان في العمل على وسائل التواصل الاجتماعي في Eco Food أثناء التعامل مع الرومانسية في مكان العمل، وقضايا الموارد البشرية، والتوجيهات من لوس أنجلوس، واستنكار الوالدين.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-living-the-dream",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-18",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:55:53.575843+00:00"
+    },
+    "316648": {
+        "Title": "مسلسل Unaccustomed Earth",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/ee43048d2d6c6be1f81478718d791831-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Family",
+            "Romance"
+        ],
+        "GenresAr": [
+            "دراما",
+            "عائلي",
+            "رومانسية"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "في منطقة كامبريدج الأمريكية الهندية الغنية، تعود قصة حب خفية إلى الظهور، مما يرسل موجات صادمة عبر المجتمع الوثيق ويختبر الروابط الثقافية والولاءات والتقاليد القديمة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-unaccustomed-earth",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-17",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:56:02.182859+00:00"
+    },
+    "316489": {
+        "Title": "مسلسل The Five-Star Weekend",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/090f028470d967684ad9dc0657dfcb51-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تستضيف مؤثرة طعام محبوبة تواجه الخسارة أربعة أصدقاء من فصول مختلفة من حياتها لقضاء عطلة نهاية الأسبوع في “نانتوكيت”، حيث تظهر الحقائق المخفية وتتطور العلاقات وسط الرفاهية الساحلية.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-five-star-weekend",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-07-09",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 0,
+        "last_scraped": "2026-12-24T23:56:10.630150+00:00"
+    },
+    "316480": {
+        "Title": "مسلسل Sunshine Girls",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/5d447c428f63c1cf8c7ad221dff7300c-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Family"
+        ],
+        "GenresAr": [
+            "دراما",
+            "عائلي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يؤدي الانتقال المفاجئ من مدينة نيويورك إلى كاليفورنيا إلى وصول الطموحة أوليفيا إلى مدرسة Valley High، حيث تهز المؤثرة المؤثرة رايلي وتايلور المحبة للخيول عامها الأول.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-sunshine-girls",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-15",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 10,
+        "last_scraped": "2026-12-24T23:56:19.104416+00:00"
+    },
+    "316174": {
+        "Title": "مسلسل Prisoner 951",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/9cd985492a6b6c9ed87dbf0a7fe903c1-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "قصة نازنين زاغاري راتكليف الحقيقية التي سُجنت في إيران وفُصلت عن ابنتها، وزوجها ريتشارد الذي خاض صراعاً مع كل من الحكومتين البريطانية والإيرانية من أجل تأمين إطلاق سراحها.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-prisoner-951",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2025",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 5,
+        "last_scraped": "2026-12-24T23:56:27.844941+00:00"
+    },
+    "316081": {
+        "Title": "مسلسل Timberlake",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/5fcab8b3b27cf1e5d2b9ff6ba3d76e36-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Biography",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "سيرة ذاتية",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تدور أحداث المسلسل حول المغني جاستن تيمبرليك الذي يستعرض مسيرته الفنية وحياته الشخصية، متناولًا النجاحات التي حققها والتحديات التي واجهها من خلال مقابلات حصرية مع عائلته وأصدقائه إلى جانب لقطات أرشيفية لم تُعرض من قبل",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-timberlake",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 4,
+        "last_scraped": "2026-12-24T23:56:36.355720+00:00"
+    },
+    "316061": {
+        "Title": "مسلسل The Murder of JonBenét Ramsey",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/808cf5da92413c9b638b63e2e1452361-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "دراما",
+            "غموض"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يواجه “باتسي” و”جون رامزي” وطأة الحزن والتدقيق بعد مقتل ابنتهما، بينما يتعثر تحقيق تشوبه العيوب وسط النزاعات والضجة الإعلامية العارمة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-murder-of-jonbenet-ramsey",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-24T23:56:44.959694+00:00"
+    },
+    "316023": {
+        "Title": "مسلسل The Price of Glee",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/745378de549f7c7f558153e55de8e031-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Documentary"
+        ],
+        "GenresAr": [
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "احصل على لمحة داخلية عن الانتصارات والمآسي التي تحيط بمسلسل غلي.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-price-of-glee",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2023",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 3,
+        "last_scraped": "2026-12-24T23:56:53.429307+00:00"
+    },
+    "316017": {
+        "Title": "مسلسل Recap",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/72b137d90c646b5e8f8c0ea8deeb0eaf-400x587.png",
+        "Source": "",
+        "Genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+        ],
+        "GenresAr": [
+            "رعب",
+            "غموض",
+            "إثارة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تستيقظ عائلة كل يوم دون أي ذكرى للماضي، وتعتمد على تسجيلات للبقاء على قيد الحياة. ولكن مواجهة مرعبة تكشف أسرارهم وتضع كل ما يؤمنون به على المحك.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-recap",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 0,
+        "last_scraped": "2026-12-24T23:57:01.903482+00:00"
+    },
+    "315961": {
+        "Title": "مسلسل The Riot",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/5d786baa17518a5189591dc6df0f3bf7-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "عام 1989، في “بولندا” حديثة العهد بالديمقراطية، يسابق سجين مخضرم وسياسي صاعد الزمن لتفادي إراقة الدماء في سجن “مروكي”، حيث لا تزال ممارسات العهد السابق راسخة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-riot",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Polish",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-24T23:57:10.587968+00:00"
+    },
+    "315949": {
+        "Title": "مسلسل Grifters",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/8b499913741803d4c48a6fc546635a4d-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Thriller"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "إثارة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يسأم “غابرييل” ضيق الحال وديون عائلته المتراكمة، فتراوده فكرة الانضمام إلى رفاقه المحتالين، الذين يعيشون حياة البذخ بفضل عمليات الاحتيال الإلكترونية.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-grifters",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Portuguese",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:57:19.046745+00:00"
+    },
+    "315934": {
+        "Title": "مسلسل Gabby’s Dollhouse: Makers and Bakers Holiday",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/a1891e47e6f60bc223388305caf93eeb.jpg",
+        "Source": "",
+        "Genres": [
+            "Family",
+            "Game show",
+            "Reality tv"
+        ],
+        "GenresAr": [
+            "عائلي",
+            "Game show",
+            "Reality tv"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تخوض ثنائيات من الصغار الموهوبين في الخبز والابتكار تحديات ذات طابع احتفالي بمناسبة موسم الأعياد، في هذا المسلسل الممتع الذي تقدمه “ليلا لوكهارت كرينر”، نجمة “بيت دُمى غابي”.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-gabbys-dollhouse-makers-and-bakers-holiday",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 4,
+        "last_scraped": "2026-12-24T23:57:27.741003+00:00"
+    },
+    "316352": {
+        "Title": "مسلسل The Twilight Zone 1959",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/9447e546368e7e65f10765e6a1e0e093-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+        ],
+        "GenresAr": [
+            "دراما",
+            "فانتازيا",
+            "رعب"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "في إطار من الرعب والدراما، يجد مجموعة من الأشخاص العاديون أنفسهم في مواقف صعبة للغاية، حيث يحاول كل منهم تفادي العواقب على طريقته الخاصة، وتتوالى بعدها الأحداث.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-twilight-zone-1959",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "1959-1964",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 36,
+        "last_scraped": "2026-12-24T23:58:10.609024+00:00"
+    },
+    "315808": {
+        "Title": "مسلسل Wentworth: Halfway Home",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/ea00407f7ebb1d6b6066d5cad68c0e33-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "خرجت سوزان «بومر» جينكنز لتوّها من أسوار السجن بإفراجٍ مشروط، وحطّت رحالها في دار سالي لي الانتقالية، يحدوها عزمٌ على ترميم حياتها المهشَّمة، وخوضِ معركةٍ لاستعادة حضانة ابنتها. غير أنّ موت أحد النزلاء يقلب الدار رأسًا على عقب، فيصير كلُّ من تحت سقفها موضعَ شكّ.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-wentworth-halfway-home",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 12,
+        "last_scraped": "2026-12-24T23:58:19.234382+00:00"
+    },
+    "315630": {
+        "Title": "مسلسل The December Breeze",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/454abe245276730f9d63a435c98683be-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "مشاهدة وتحميل مسلسل The December Breeze كامل مترجم بجودة عالية HD على موقع فاصل إعلاني FaselHD، جميع حلقات الموسم بالترتيب مع مشاهدة مباشرة وتحميل بجودات",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-december-breeze",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Spanish",
+        "ReleaseDate": "2026-12-04",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:58:27.750012+00:00"
+    },
+    "315620": {
+        "Title": "مسلسل O Saathi Re",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/7f203bbc18ebaa718b27a3c8d09c3bc4-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "GenresAr": [
+            "دراما",
+            "رومانسية"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يواجه الزوجان المطلقان نموًا في المودة أثناء تعاملهما مع التعقيدات والاختلالات في علاقتهما.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-o-saathi-re",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Hindi",
+        "ReleaseDate": "2026-12-04",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-24T23:58:36.317765+00:00"
+    },
+    "315591": {
+        "Title": "مسلسل All the Love Our Hearts Carry",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/f329e7bb59ae577d5e40c51267df856b-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "GenresAr": [
+            "دراما",
+            "رومانسية"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 50,
+        "Country": null,
+        "Description": "تدور أحداث الفيلم حول سيكندر، طالب الحقوق بجامعة هارفارد، الذي يواجه حادثة غيرت حياته مما جعله يبقي الآخرين بعيدًا، وليزا، الفنانة الموهوبة التي تنبض بالحياة ولكن لديها ماض مضطرب. يجتمعون في إيطاليا.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-all-the-love-our-hearts-carry",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Urdu",
+        "ReleaseDate": "2026-12-04",
+        "EpisodeDuration": "50د",
+        "Number Of Episodes Text": 7,
+        "last_scraped": "2026-12-24T23:58:44.804746+00:00"
+    },
+    "315555": {
+        "Title": "مسلسل Andrew Tate: Toxic Empire",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/84ca0a595847e287ec5b833907bbb2c3-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime"
+        ],
+        "GenresAr": [
+            "جريمة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "سلسلة وثائقية من أربعة أجزاء تتتبع الصعود النيزكي لأندرو تيت كمؤثر وتفحص مزاعم المساعي التجارية المفترسة التي مولت الإمبراطورية العالمية التي أنشأها مع شقيقه.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-andrew-tate-toxic-empire",
+        "Status": "مستمر",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-11-25",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 4,
+        "last_scraped": "2026-12-24T23:58:53.240079+00:00"
+    },
+    "315527": {
+        "Title": "مسلسل The Iris Affair",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/714d3d4cb783de64e0f9aa41947ecf90-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Mystery",
+            "Thriller"
+        ],
+        "GenresAr": [
+            "غموض",
+            "إثارة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تسرق العبقرية عديمة الرحمة، إيريس نيكسون، رمزًا غامضًا من فاعل خير ساحر وتختفي. يبدأ العد التنازلي المتوتر وهي تسابق لكشف لغز الكود.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-iris-affair",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2025-10-16",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-24T23:59:01.566055+00:00"
+    },
+    "315495": {
+        "Title": "مسلسل Secret Service",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/31eecea3a19f3d25456de4f4c01b4a73-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "دراما",
+            "إثارة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 60,
+        "Country": null,
+        "Description": "تسابق ضابطة مخابرات بريطانية الزمن للكشف عن العلاقات المحتملة لسياسية بريطانية مع الكرملين، مما يعرض سمعتها وعائلتها للخطر، بينما تلوح في الأفق جريمة قتل وانتخابات.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-secret-service",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-04-27",
+        "EpisodeDuration": "60د",
+        "Number Of Episodes Text": 0,
+        "last_scraped": "2026-12-25T00:01:03.242798+00:00"
+    },
+    "315448": {
+        "Title": "مسلسل Skins UK",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/e0fc8b6728e3b4024fce81487deeca65.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 46,
+        "Country": null,
+        "Description": "الحياة الفوضوية، والحب، والارتفاعات الهذيانية، والانخفاضات الحتمية للأصدقاء المراهقين الصاخبين في بريستول.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-skins",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2011-01-17",
+        "EpisodeDuration": "46د",
+        "Number Of Episodes Text": 0,
+        "last_scraped": "2026-12-25T00:02:04.828864+00:00"
+    },
+    "315473": {
+        "Title": "مسلسل Rake",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/cf1e3ffda39b3d5e5cc3750976243d71-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "GenresAr": [
+            "كوميدي",
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 60,
+        "Country": null,
+        "Description": "كليفر جرين مدمن مخدرات وعليه ديون قمار ضخمة مع بعض الشخصيات المشبوهة للغاية ويقع في حب عاهرة. وهو أيضًا محامٍ جنائي جيد جدًا، قادر على الفوز في القضايا التي لا يمكن الفوز بها.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-rake",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English, Polish, Indonesian, Turkish",
+        "ReleaseDate": "2011-07-13",
+        "EpisodeDuration": "60د",
+        "Number Of Episodes Text": 0,
+        "last_scraped": "2026-12-25T00:02:44.985390+00:00"
+    },
+    "315358": {
+        "Title": "مسلسل Pride and Prejudice",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/dcabdc07fb008278fdde1377b0a5fb13-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "GenresAr": [
+            "كوميدي",
+            "دراما",
+            "رومانسية"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تتغلب إليزابيث بينيت ومالك الأرض الثري فيتزويليام دارسي على الكبرياء والتحيز كعقبات في علاقتهما المعقدة قبل العثور على الحب والزواج.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-pride-and-prejudice",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-03",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-25T00:02:53.266563+00:00"
+    },
+    "315297": {
+        "Title": "مسلسل World War II: Behind Enemy Lines",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/18ac5f58e8e5109ae9a0a8c166e15021-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Documentary",
+            "History",
+            "War",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "Documentary",
+            "History",
+            "War",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": 45,
+        "Country": null,
+        "Description": "يتبع الفيلم المهام الجريئة التي قامت بها الفرقة 101 المحمولة جواً داخل أوروبا التي يحتلها النازيون، من D-Day إلى VE-Day، باستخدام لقطات أرشيفية ملونة وغير مرئية سابقًا.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-world-war-ii-behind-enemy-lines",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-02",
+        "EpisodeDuration": "45د",
+        "Number Of Episodes Text": 4,
+        "last_scraped": "2026-12-25T00:03:01.708461+00:00"
+    },
+    "315288": {
+        "Title": "مسلسل The Good Boss",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/1495515d0aba22dd29a46c1841c7f0fe-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "GenresAr": [
+            "كوميدي",
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "جوليو زاغني هو “الرئيس المثالي”، الحاكم المحبوب بلا منازع لمصنع عجلة القيادة الخاص به وعائلته. يمكن للأصدقاء والأقارب والموظفين أن يخرجوا عن المسار الصحيح، لأنه موجود دائمًا لإصلاح الأمور مهما كانت التكلفة. لكن…",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-good-boss",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Italian",
+        "ReleaseDate": "2026-12-02",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-25T00:03:10.292251+00:00"
+    },
+    "315210": {
+        "Title": "مسلسل Trinity",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/12/8724567d84b47f910ae515ee23b8e50f-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama",
+            "Thriller"
+        ],
+        "GenresAr": [
+            "دراما",
+            "إثارة"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تأخذ حياة ضابطة بحرية متفانية منعطفًا غير متوقع عندما تقودها علاقتها بوزير الدفاع إلى شبكة من المؤامرات السياسية والمؤامرة المحتملة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-trinity",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-12-01",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 7,
+        "last_scraped": "2026-12-25T00:03:18.726671+00:00"
+    },
+    "315159": {
+        "Title": "مسلسل The Boy Who Stole Billions",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/a36ffe740115828ffeed593f446c79f3-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Documentary",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "Crime",
+            "Documentary",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "في سن الثلاثين، كان سام بانكمان فرايد يدير إمبراطورية عملات مشفرة بقيمة 32 مليار دولار حتى تمت إدانته بسرقة 8 مليارات دولار من أموال العملاء، وهي واحدة من أكبر عمليات الاحتيال في تاريخ الولايات المتحدة. لأول مرة يروي قصته من السجن.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-boy-who-stole-billions",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026-11-30",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 3,
+        "last_scraped": "2026-12-25T00:03:27.391888+00:00"
+    },
+    "314892": {
+        "Title": "مسلسل Toos: The Van der Valk Kidnapping",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/da2debb05b8489a2ae28e9953a970a5c-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "عندما تُختطف كبيرة العائلة في امبراطورية فنادق هولندية طلبًا للفدية عام 1982، تبذل عائلتها أقصى ما في وسعها لتحريرها من قبضة الخاطفين، في أحداث مستوحاة من قصة حقيقية.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-toos-the-van-der-valk-kidnapping",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Dutch",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-25T00:03:36.160334+00:00"
+    },
+    "314881": {
+        "Title": "مسلسل Always on Call",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/007a40d80286ff74a8c2733272762873-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Drama"
+        ],
+        "GenresAr": [
+            "دراما"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "يتعامل طاقم طبّي متفانٍ مع صراعات شخصية وضغوط سياسية، فضلًا عن تعيين جديد محفوف بالمخاطر، في قسم طوارئ يواجه ضغطًا هائلًا في مدينة “أوسلو”.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-always-on-call",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "Norwegian",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 7,
+        "last_scraped": "2026-12-25T00:03:44.063612+00:00"
+    },
+    "314777": {
+        "Title": "مسلسل Blade Runner 2099",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/871b85a665f2fba19357724d558c9ef6-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Action",
+            "Drama",
+            "Mystery"
+        ],
+        "GenresAr": [
+            "أكشن",
+            "دراما",
+            "غموض"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "في إطار من الخيال العلمي، تدور الأحداث بعد خمسين عامًا من أحداث فيلم (Blade Runner 2049)، حيث تستكشف مرحلة جديدة في ذلك العالم المستقبلي وما يشهده من تطورات وصراعات.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-blade-runner-2099",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 8,
+        "last_scraped": "2026-12-25T00:03:52.661458+00:00"
+    },
+    "314654": {
+        "Title": "مسلسل The Trials of Karen Read",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/ea904e045574c64a1b15885c21a3ec44-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Documentary"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "وثائقي"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "هل كان حادثًا أم شجارًا مميتًا أم عملية تستّر متقنة؟ يغوص مسلسل الجريمة الحقيقية هذا في تفاصيل محاكمة “كارين ريد” بتهمة القتل، والتي أثارت نظريات مؤامرة انتشرت كالنار في الهشيم.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-trials-of-karen-read",
+        "Status": "TV-MA",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 3,
+        "last_scraped": "2026-12-25T00:04:01.133648+00:00"
+    },
+    "314602": {
+        "Title": "مسلسل Toxic",
+        "Category": "series",
+        "Image Source": "https://static.faselhdcdn.com/wp-content/uploads/2026/11/556081a50e0d87f848182f9e9c76beae-400x600.jpg",
+        "Source": "",
+        "Genres": [
+            "Crime",
+            "Documentary",
+            "Reality tv"
+        ],
+        "GenresAr": [
+            "جريمة",
+            "وثائقي",
+            "Reality tv"
+        ],
+        "Format": "1080p WEB-DL",
+        "Runtime": null,
+        "Country": null,
+        "Description": "تقوم إليزابيث تشامبرز بالتحقيق في العلاقات السامة.",
+        "SeasonsUrl": "https://www.faselhd.cc/seasons/%d9%85%d8%b3%d9%84%d8%b3%d9%84-toxic",
+        "Status": "مكتمل",
+        "ViewingLevel": "",
+        "Language": "English",
+        "ReleaseDate": "2026",
+        "EpisodeDuration": "",
+        "Number Of Episodes Text": 6,
+        "last_scraped": "2026-12-25T00:04:18.304127+00:00"
     }
 }
